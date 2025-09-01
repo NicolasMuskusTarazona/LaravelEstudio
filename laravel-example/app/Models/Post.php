@@ -4,6 +4,8 @@ namespace App\Models;
 
 use Illuminate\Database\Eloquent\Model;
 use Illuminate\Database\Eloquent\Factories\HasFactory;
+use App\Models\Category;
+use Illuminate\Database\Eloquent\SoftDelete;
 
 class Post extends Model
 {
@@ -11,8 +13,13 @@ class Post extends Model
     protected $table = "posts";
 
     protected $fillable = [
-        'title','content','status'
-        'published_at', 'conver_image', 'tags', 'metadss'
+        'title',
+        'content',
+        'status',
+        'published_at',
+        'conver_image',
+        'tags',
+        'meta'
     ];
 
     protected $casts = [

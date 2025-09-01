@@ -11,6 +11,9 @@ return new class extends Migration
      */
     public function up(): void
     {
+        if(Schema::hast)
+
+        
         Schema::table('posts', function (Blueprint $table) {
             // Agregar las nuevas columnas
             $table->dropColumn([
